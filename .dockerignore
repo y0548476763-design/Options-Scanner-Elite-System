@@ -1,0 +1,12 @@
+node_modules
+.next
+*.db
+*.pyc
+__pycache__
+.git
+.env*
+! .env.example
+scratch
+*.webp
+*.png
+*.jpg
